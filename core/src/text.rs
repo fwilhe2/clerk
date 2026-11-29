@@ -13,7 +13,7 @@ use crate::ocr::{self, Ocr};
 use crate::read;
 
 /// Raised whenever a reader gets better, so documents read by an older one are read again.
-pub(crate) const READERS: i64 = 2;
+pub(crate) const READERS: i64 = 3;
 
 /// The thread a reader runs on. Readers parse whatever is in the folder and may panic on it; see
 /// [`quiet_reader_panics`].

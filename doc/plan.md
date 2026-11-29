@@ -63,7 +63,7 @@ its word processor and spreadsheet use: `grind-open` tells ODF, `.docx` and `.xl
 their bytes and hands back a document. Both projects are AGPL-3.0-or-later.
 
 - **A git dependency on a release tag**, since grind's releases are tagged but not published to
-  crates.io: `grind-open = { git = "https://github.com/fwilhe2/grind", tag = "v0.1.1" }`. Cargo
+  crates.io: `grind-open = { git = "https://github.com/fwilhe2/grind", tag = "v0.4.1" }`. Cargo
   finds grind's other crates by name in grind's workspace.
 - **clerk moves to a newer release on purpose:** a new tag in `core/Cargo.toml` (Dependabot
   proposes it), followed by the tests. An unreleased commit of grind's `main` only when clerk

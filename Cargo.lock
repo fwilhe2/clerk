@@ -775,8 +775,8 @@ dependencies = [
 
 [[package]]
 name = "grind-core"
-version = "0.1.1"
-source = "git+https://github.com/fwilhe2/grind?tag=v0.1.1#5cd6fb326a261c963a8b69ee687c589956369ead"
+version = "0.4.1"
+source = "git+https://github.com/fwilhe2/grind?tag=v0.4.1#b02549c29dc90c4a9a1589ed58ac02d7c764eb1f"
 dependencies = [
  "base64",
  "kdl",
@@ -788,8 +788,8 @@ dependencies = [
 
 [[package]]
 name = "grind-docx"
-version = "0.1.1"
-source = "git+https://github.com/fwilhe2/grind?tag=v0.1.1#5cd6fb326a261c963a8b69ee687c589956369ead"
+version = "0.4.1"
+source = "git+https://github.com/fwilhe2/grind?tag=v0.4.1#b02549c29dc90c4a9a1589ed58ac02d7c764eb1f"
 dependencies = [
  "base64",
  "grind-core",
@@ -799,8 +799,8 @@ dependencies = [
 
 [[package]]
 name = "grind-ooxml"
-version = "0.1.1"
-source = "git+https://github.com/fwilhe2/grind?tag=v0.1.1#5cd6fb326a261c963a8b69ee687c589956369ead"
+version = "0.4.1"
+source = "git+https://github.com/fwilhe2/grind?tag=v0.4.1#b02549c29dc90c4a9a1589ed58ac02d7c764eb1f"
 dependencies = [
  "grind-core",
  "quick-xml",
@@ -809,8 +809,8 @@ dependencies = [
 
 [[package]]
 name = "grind-open"
-version = "0.1.1"
-source = "git+https://github.com/fwilhe2/grind?tag=v0.1.1#5cd6fb326a261c963a8b69ee687c589956369ead"
+version = "0.4.1"
+source = "git+https://github.com/fwilhe2/grind?tag=v0.4.1#b02549c29dc90c4a9a1589ed58ac02d7c764eb1f"
 dependencies = [
  "grind-core",
  "grind-docx",
@@ -821,10 +821,11 @@ dependencies = [
 
 [[package]]
 name = "grind-sheet"
-version = "0.1.1"
-source = "git+https://github.com/fwilhe2/grind?tag=v0.1.1#5cd6fb326a261c963a8b69ee687c589956369ead"
+version = "0.4.1"
+source = "git+https://github.com/fwilhe2/grind?tag=v0.4.1#b02549c29dc90c4a9a1589ed58ac02d7c764eb1f"
 dependencies = [
  "grind-core",
+ "libm",
  "quick-xml",
  "serde",
  "zip",
@@ -832,8 +833,8 @@ dependencies = [
 
 [[package]]
 name = "grind-text"
-version = "0.1.1"
-source = "git+https://github.com/fwilhe2/grind?tag=v0.1.1#5cd6fb326a261c963a8b69ee687c589956369ead"
+version = "0.4.1"
+source = "git+https://github.com/fwilhe2/grind?tag=v0.4.1#b02549c29dc90c4a9a1589ed58ac02d7c764eb1f"
 dependencies = [
  "base64",
  "grind-core",
@@ -842,9 +843,10 @@ dependencies = [
 
 [[package]]
 name = "grind-xlsx"
-version = "0.1.1"
-source = "git+https://github.com/fwilhe2/grind?tag=v0.1.1#5cd6fb326a261c963a8b69ee687c589956369ead"
+version = "0.4.1"
+source = "git+https://github.com/fwilhe2/grind?tag=v0.4.1#b02549c29dc90c4a9a1589ed58ac02d7c764eb1f"
 dependencies = [
+ "grind-core",
  "grind-ooxml",
  "grind-sheet",
  "quick-xml",
@@ -1087,6 +1089,12 @@ name = "libc"
 version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+
+[[package]]
+name = "libm"
+version = "0.2.16"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 
 [[package]]
 name = "libsqlite3-sys"
